@@ -12,15 +12,15 @@ import schedule
 import yfinance as yf
 import requests
 
-# === TELEGRAM BOT DETAILS ===
+#TELEGRAM BOT DETAILS 
 bot_token = '7647726461:AAGBYEUaEMuKDgEdW-3oS930KjNQs1OexmA'
 chat_id = '-4692204955'  # Group chat ID
 
-# === Fetch current IST time using a reliable API (ipgeolocation) ===
+
 def get_current_ist_time():
     try:
-        url = "https://api.ipgeolocation.io/timezone?apiKey=a30d2eadcb9448fb8ab9f14c0f1f0968&tz=Asia/Kolkata"  # Replace with your API key
-        response = requests.get(url, timeout=30)  # Increased timeout
+        url = "https://api.ipgeolocation.io/timezone?apiKey=a30d2eadcb9448fb8ab9f14c0f1f0968&tz=Asia/Kolkata" 
+        response = requests.get(url, timeout=30)  
         data = response.json()
         if response.status_code == 200:
             current_time_str = data["date_time"]
